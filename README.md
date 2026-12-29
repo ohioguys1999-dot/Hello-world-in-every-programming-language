@@ -2,6 +2,7 @@
 Hello world, in every programming language ever.
 if you wanna commit its fine and maybe you could help fill the rest
 because even though it says every programming language, not every one is here.
+and here some file extensions and their languages too.
 
 
 | File Name | Language |
